@@ -1,20 +1,20 @@
 {
-  "name": "nutpie",
-  "package": "nutpie",
-  "version": "1.0.0",
-  "title": "مكتبة nutpie — مكتبة nutpie للغة APL للغة APL",
-  "description": "مكتبة nutpie للغة APL. كلمات عربية للغة APL تلف حزمة nutpie.",
-  "entry": "nutpie_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nutpie"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nutpie"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nutpie"
+ "name": "nutpie",
+ "package": "nutpie",
+ "version": "1.0.0",
+ "title": "مكتبة nutpie للغة APL",
+ "description": "مكتبة nutpie للغة APL. كلمات عربية للغة APL تلف حزمة nutpie.",
+ "entry": "nutpie_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nutpie"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nutpie"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nutpie"
 }
