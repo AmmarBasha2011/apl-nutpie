@@ -3,7 +3,7 @@
  "package": "nutpie",
  "version": "1.0.0",
  "title": "مكتبة nutpie للغة APL",
- "description": "مكتبة nutpie للغة APL. كلمات عربية للغة APL تلف حزمة nutpie.",
+ "description": "أخذ عينات من نماذج Stan وPyMC بأسماء عربية: التجميع والتشغيل.",
  "entry": "nutpie_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
